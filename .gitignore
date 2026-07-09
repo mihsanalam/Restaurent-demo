@@ -1,0 +1,22 @@
+# Dependency directories
+**/node_modules/
+**/dist/
+**/build/
+
+# Local env files
+**/.env
+**/.env.*
+
+# OS files
+**/.DS_Store
+Thumbs.db
+
+# IDE files
+**/.vscode/
+**/.idea/
+**/*.suo
+**/*.ntvs*
+**/*.njsproj
+**/*.sln
+**/*.sw?
+**/tmp/
